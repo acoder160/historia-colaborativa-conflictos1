@@ -2,3 +2,14 @@ hola somos andri y moha y estamos haciendo preuba de git.
 hola
 hi
 bye;
+
+
+-----------------
+
+Al principio parecía complicado, pero poco a poco entendimos.  
+Git nos permite guardar cambios sin miedo a perder nada.  
+También podemos colaborar sin pisarnos el trabajo.  
+Cada commit cuenta parte de nuestra aventura.  
+Poco a poco, el proyecto empieza a tomar forma.  
+Entre "hola", "hi" y "bye", vamos aprendiendo a versionar.  
+Fin de la historia: esto fue solo el comienzo 🚀.  
