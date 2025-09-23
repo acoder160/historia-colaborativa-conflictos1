@@ -10,3 +10,5 @@ Cada commit cuenta parte de nuestra aventura.
 Poco a poco, el proyecto empieza a tomar forma.  
 ntre "hola", "hi" y "bye", vamos aprendiendo a versionar.  
 Fin de la historia: esto fue solo el comienzo 🚀. 
+
+Resolver conflictos
